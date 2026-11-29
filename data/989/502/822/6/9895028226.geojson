@@ -9,7 +9,20 @@
     "geom:bbox":"-14.48333,12.4,-14.48333,12.4",
     "geom:latitude":12.4,
     "geom:longitude":-14.48333,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"8335053",
+    "gn:asciiname":"Sonaco",
+    "gn:country_code":"GW",
+    "gn:dem":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2369196,
+    "gn:latitude":12.4,
+    "gn:longitude":-14.48333,
+    "gn:modification_date":"2023-12-28",
+    "gn:name":"Sonaco",
     "gn:population":2753,
+    "gn:timezone":"Africa/Bissau",
     "iso:country":"GW",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758239 (Sonaco), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2369196: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2369196"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895028226,
-    "wof:lastmodified":1795735195,
+    "wof:lastmodified":1795932562,
     "wof:name":"Sonaco",
     "wof:parent_id":1108758239,
     "wof:placetype":"locality",

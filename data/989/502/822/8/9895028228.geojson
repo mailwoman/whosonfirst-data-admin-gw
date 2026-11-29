@@ -9,7 +9,20 @@
     "geom:bbox":"-14.15427,12.66286,-14.15427,12.66286",
     "geom:latitude":12.66286,
     "geom:longitude":-14.15427,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"11995997",
+    "gn:asciiname":"Pirada",
+    "gn:country_code":"GW",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":2370751,
+    "gn:latitude":12.66286,
+    "gn:longitude":-14.15427,
+    "gn:modification_date":"2023-12-20",
+    "gn:name":"Pirada",
     "gn:population":2980,
+    "gn:timezone":"Africa/Bissau",
     "iso:country":"GW",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108758235 (Pirada), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2370751: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2370751"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895028228,
-    "wof:lastmodified":1795735195,
+    "wof:lastmodified":1795932562,
     "wof:name":"Pirada",
     "wof:parent_id":1108758235,
     "wof:placetype":"locality",
